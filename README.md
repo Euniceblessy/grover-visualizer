@@ -1,10 +1,10 @@
-# 🔮 Quantum Search Visualizer (Grover's Algorithm)
+# Quantum Search Visualizer (Grover's Algorithm)
 
 This project demonstrates the difference between classical search and quantum search using Grover's Algorithm.
 
 ---
 
-## 🚀 Overview
+## Overview
 
 The system compares:
 
@@ -15,7 +15,7 @@ It uses a Node.js backend and a Python-based quantum simulation built with Qiski
 
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 - Frontend: HTML, CSS, JavaScript
 - Backend: Node.js (Express)
@@ -23,7 +23,7 @@ It uses a Node.js backend and a Python-based quantum simulation built with Qiski
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 1. Classical search checks elements sequentially
 2. Quantum system:
@@ -34,7 +34,7 @@ It uses a Node.js backend and a Python-based quantum simulation built with Qiski
 
 ---
 
-## 📊 Features
+## Features
 
 - Input size (N must be power of 2)
 - Target-based search
@@ -44,7 +44,7 @@ It uses a Node.js backend and a Python-based quantum simulation built with Qiski
 
 ---
 
-## 🧪 Example
+## Example
 
 Input:
 N = 8  
@@ -57,7 +57,7 @@ Output:
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ### Backend
 ```bash
